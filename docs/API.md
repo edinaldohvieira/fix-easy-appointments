@@ -1,0 +1,2 @@
+# Contrato a homologar
+GET services, providers, availabilities. Bearer Token. Disponibilidade: serviceId, providerId, date (YYYY-MM-DD). Espera arrays JSON diretos; horários HH:MM; providers.services como IDs numéricos. A versão exata instalada e os shortcodes originais não foram fornecidos; confirmar formatos reais. Paginação não implementada; catálogo limitado à resposta padrão do servidor. Nenhuma credencial ou resposta bruta deve chegar ao frontend.

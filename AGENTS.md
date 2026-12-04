@@ -1,0 +1,2 @@
+# Regras de desenvolvimento
+PHP 8.1+, WordPress HTTP API, JS puro quando necessário. Não registrar tokens ou respostas brutas. Usar allowlist de campos, escaping, capabilities e nonces. Configuração por site, sem fallback no Multisite. Não alterar contratos da API sem validar versão instalada. Atualizar CHANGELOG e testes a cada versão. Não declarar testes não executados. Pagamento opcional por serviço; suportar horário e diária nas versões futuras.

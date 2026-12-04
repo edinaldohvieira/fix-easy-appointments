@@ -1,0 +1,2 @@
+# Arquitetura
+Bootstrap -> Plugin -> API_Client -> Easy!Appointments. O cliente aceita somente três endpoints GET, bloqueia redirecionamentos e usa wp_safe_remote_get. O cache contém apenas campos filtrados e usa transients por site. O painel exige manage_options e nonce para diagnóstico. Sem endpoint REST público nesta fase; shortcodes são renderizados no servidor. Não há controle de concorrência de reservas ainda. Limitar tráfego de páginas públicas no servidor/CDN conforme necessidade.

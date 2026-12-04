@@ -9,6 +9,7 @@
  * Text Domain: fix-easy-appointments
  */
 defined('ABSPATH') || exit;
+
 require_once __DIR__.'/includes/class-api-client.php';
 require_once __DIR__.'/includes/class-plugin.php';
 add_action('plugins_loaded', [\Fixonweb\EasyAppointments\Plugin::class, 'init']);

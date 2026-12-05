@@ -12,4 +12,5 @@ defined('ABSPATH') || exit;
 
 require_once __DIR__.'/includes/class-api-client.php';
 require_once __DIR__.'/includes/class-plugin.php';
+require_once __DIR__.'/includes/shortcodes-temporarios.php';
 add_action('plugins_loaded', [\Fixonweb\EasyAppointments\Plugin::class, 'init']);
